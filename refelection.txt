@@ -1,0 +1,2 @@
+Base on this lab, I learned that using branches is a powerful and safe way for a team of softeare engineers.
+This is because when collaborate, keep track on the history and change by branch and merge can help the team in 3 main ways. First is safely prevent the risk of someone edited the main code incorrectly. Second is make other team memebers know what is the new version change did and easier for review later. Third reason is it can let the "what if" experimentation convenient and safe by not chagne the main branch.
